@@ -1,6 +1,6 @@
 Welcome to the tasks-in-vue wiki!
 
-Стили - Options API и Composition API
+# Стили - Options API и Composition API
 
 # Options API
 
